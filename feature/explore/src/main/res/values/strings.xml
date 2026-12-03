@@ -1,0 +1,16 @@
+<resources>
+    <string name="explore_title">Repo Radar</string>
+    <string name="explore_subtitle">Find repos. Follow their releases.</string>
+    <string name="explore_search_hint">Search GitHub repositories</string>
+    <string name="explore_clear">Clear search</string>
+    <string name="explore_error_title">Couldn\'t load repositories</string>
+    <string name="explore_retry">Try again</string>
+    <string name="explore_empty_title">No repositories found</string>
+    <string name="explore_empty_message">Try fewer words or another language.</string>
+    <string name="explore_load_more_failed">Couldn\'t load more. Tap to retry</string>
+    <string name="explore_end">That\'s everything GitHub returns for this search</string>
+    <string name="sort_best_match">Best match</string>
+    <string name="sort_stars">Most stars</string>
+    <string name="sort_updated">Recently updated</string>
+    <string name="language_any">Any language</string>
+</resources>

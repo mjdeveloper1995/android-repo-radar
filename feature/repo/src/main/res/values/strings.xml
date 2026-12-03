@@ -1,0 +1,19 @@
+<resources>
+    <string name="repo_back">Back</string>
+    <string name="repo_open_github">Open on GitHub</string>
+    <string name="repo_error_title">Couldn\'t load this repository</string>
+    <string name="repo_retry">Try again</string>
+    <string name="repo_last_push">Last push %1$s</string>
+    <string name="repo_stars">Stars</string>
+    <string name="repo_forks">Forks</string>
+    <string name="repo_issues">Open issues</string>
+    <string name="repo_language">Language</string>
+    <string name="repo_license">License</string>
+    <string name="repo_follow">Follow releases</string>
+    <string name="repo_following">On your radar</string>
+    <string name="repo_releases">Releases</string>
+    <string name="repo_latest">LATEST</string>
+    <string name="repo_prerelease">Pre-release</string>
+    <string name="repo_no_releases_title">No releases yet</string>
+    <string name="repo_no_releases_message">Follow it anyway: you\'ll hear about the first one.</string>
+</resources>

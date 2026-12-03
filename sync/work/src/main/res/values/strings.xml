@@ -1,0 +1,6 @@
+<resources>
+    <string name="release_channel_name">New releases</string>
+    <string name="release_channel_description">When a repo on your radar ships a new release</string>
+    <string name="release_notification_title">New release in %1$s</string>
+    <string name="release_summary_title">%1$d repos have new releases</string>
+</resources>

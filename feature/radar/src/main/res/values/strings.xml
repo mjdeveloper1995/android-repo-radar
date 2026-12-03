@@ -1,0 +1,27 @@
+<resources>
+    <string name="radar_title">Radar</string>
+    <string name="radar_checks_every">Checks every %1$d hours</string>
+    <string name="radar_checks_daily">Checks once a day</string>
+    <string name="radar_checks_off">Background checks off</string>
+    <string name="radar_last_checked">last checked %1$s</string>
+    <string name="radar_check_now">Check for releases now</string>
+    <string name="radar_empty_title">Nothing on your radar yet</string>
+    <string name="radar_empty_message">Tap the bell on any repo and you\'ll get a notification when it ships a new release.</string>
+    <string name="radar_empty_action">Explore repos</string>
+    <string name="radar_all_caught_up">You\'re all caught up</string>
+    <string name="radar_new">NEW</string>
+    <string name="radar_no_release_yet">No releases yet</string>
+    <string name="radar_unfollow">Stop following %1$s</string>
+    <string name="radar_unfollowed">Stopped following %1$s</string>
+    <string name="radar_undo">Undo</string>
+    <string name="radar_permission_text">Allow notifications to hear about new releases.</string>
+    <string name="radar_permission_allow">Allow</string>
+    <plurals name="radar_new_releases">
+        <item quantity="one">%1$d new release</item>
+        <item quantity="other">%1$d new releases</item>
+    </plurals>
+    <plurals name="radar_following">
+        <item quantity="one">Following %1$d repo</item>
+        <item quantity="other">Following %1$d repos</item>
+    </plurals>
+</resources>
